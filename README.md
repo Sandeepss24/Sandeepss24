@@ -39,6 +39,6 @@ I’m a passionate **Frontend Developer** with **2+ years of hands-on experience
 ### 📫 Connect With Me
 
 - **Email:** sandeepsanthosh2417@gmail.com  
-- **Portfolio:** your-portfolio-link  
+- **Portfolio:** https://sandeepportfolio-omega.vercel.app
 - **GitHub:** https://github.com/Sandeepss24  
-- **LinkedIn:** https://www.linkedin.com/in/sandeeps-s/
+- **LinkedIn:** https://www.linkedin.com/in/sandeeps-s
